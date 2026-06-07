@@ -1,0 +1,6 @@
+{
+  "name": "Blackflow2",
+  "description": "Sistema completo contable para control de ingresos y egresos",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
